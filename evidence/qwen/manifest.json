@@ -1,0 +1,174 @@
+{
+  "protocol": 1,
+  "model": "qwen",
+  "weights": "c1899de289a04d12100db370d81485cdf75e47ca",
+  "threads": 4,
+  "device": "cpu",
+  "attention": "torch",
+  "torch": "2.16.0+cpu",
+  "os": "Windows",
+  "python": "3.12.3",
+  "methods": [
+    "serial",
+    "lookup",
+    "prior",
+    "immediate",
+    "adaptive"
+  ],
+  "options": {
+    "mode": "adaptive",
+    "max_tokens": 48,
+    "width": 12,
+    "lookahead": 14,
+    "temperature": 0.0,
+    "seed": 7,
+    "chunk": 256,
+    "prior_strength": 4.0,
+    "latency_ms": null,
+    "guard": 0.0005
+  },
+  "trials": 3,
+  "curve": {
+    "positions": [
+      48,
+      192,
+      448
+    ],
+    "times": [
+      [
+        120.7062,
+        171.8441,
+        164.0737,
+        167.8407,
+        171.8575,
+        179.0478,
+        170.0006,
+        196.1842,
+        200.8759,
+        195.3552,
+        196.79819999999998,
+        216.88809999999998
+      ],
+      [
+        132.4766,
+        179.237,
+        178.9657,
+        152.2826,
+        183.6222,
+        170.25119999999998,
+        184.0656,
+        228.42329999999998,
+        188.9348,
+        199.58759999999998,
+        198.3926,
+        201.91379999999998
+      ],
+      [
+        174.3594,
+        227.3336,
+        228.2925,
+        224.75979999999998,
+        217.69209999999998,
+        216.83159999999998,
+        243.529,
+        254.0536,
+        245.5383,
+        243.5359,
+        252.7618,
+        268.21029999999996
+      ]
+    ]
+  },
+  "cases": [
+    [
+      "evidence",
+      "5726e3c4dd62a815002e9404",
+      "39d8ba9398cfa42bd9f7e4bfd86f2797e9e36ce49fd5f2e4857e860bf5b1fddb"
+    ],
+    [
+      "editing",
+      "5729f3831d0469140077967b",
+      "cbaa48f619ed6d6f8d54fad3507039f69d05837b313fbdf0c0ba7a2b61785f7e"
+    ],
+    [
+      "math",
+      "175",
+      "520c52252229deb281787696509e90c4492696704557225a459ed0269d4906d7"
+    ],
+    [
+      "evidence",
+      "5726ed6cf1498d1400e8f00c",
+      "acff3bae5e6ae19946e987bd737ab6fc46a22533c8e9901169f0e7719f98bc06"
+    ],
+    [
+      "editing",
+      "56e74d1f00c9c71400d76f6e",
+      "320eb3191b3f0789316d67b85f8ed1198573de4296cb6ab0b588ac43b3d5085e"
+    ],
+    [
+      "math",
+      "894",
+      "ab0259879c65cba07b4c6798726b5373563d081f294db852f46c7599fff3161a"
+    ],
+    [
+      "evidence",
+      "56e764e200c9c71400d7708e",
+      "084e609762799f179f6c7f956777e9a108db9227a04d7951871627f5d4ed053f"
+    ],
+    [
+      "editing",
+      "5728eb1a3acd2414000e01c5",
+      "eb209eb58ca2f223b02edf544f821c05f85c83d153e8720affe068ac0dd55b85"
+    ],
+    [
+      "math",
+      "946",
+      "476ec62cc0fbd4037cf4c89844ec25e5be5aa972a1a99e198da9e1c8559cd16e"
+    ],
+    [
+      "evidence",
+      "57268f2c708984140094ca25",
+      "082fc9681568a1a1fb29d5dd3f84befff33e3e83d1c44c38e9da04ba7f6c966a"
+    ],
+    [
+      "editing",
+      "57296b151d046914007793f1",
+      "e8c9f71af8e4318bf928da6c65258e02f64f081f67e799b0dad2e890749e3ef1"
+    ],
+    [
+      "math",
+      "613",
+      "6e47323f9b9519621988fa398542a117ee699440c6622061183d678f1a7124ab"
+    ],
+    [
+      "evidence",
+      "573399b54776f41900660e64",
+      "29db43d32d0b657c41d95bce351ae0fe6f6a7214bef1627496460e401d77ba8d"
+    ],
+    [
+      "editing",
+      "57296a65af94a219006aa3c3",
+      "25ad515bddaf22bfad1d1905c955b03c55e1c7f8f894d63dc9676d499bd6d00d"
+    ],
+    [
+      "math",
+      "1180",
+      "54efb119a0c463cdf4f9aa64235b45d8f5a365c110c7612d8e1bab1062fa7cd7"
+    ],
+    [
+      "evidence",
+      "57274b35f1498d1400e8f5d4",
+      "81d3bb99543159e3b6c43280e3efa55947118415b304611415b90c21137db3fd"
+    ],
+    [
+      "editing",
+      "572956c86aef051400154d1a",
+      "a8bac2a0aeecbd70fecada9cbaffcd10c332a8575776e5e4c6fabe109b9eeade"
+    ],
+    [
+      "math",
+      "618",
+      "aba710202a441b9b253287eb03e62209a5bc6d5b6c34d990365b4db99af61cb2"
+    ]
+  ]
+}
