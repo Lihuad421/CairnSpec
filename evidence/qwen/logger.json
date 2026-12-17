@@ -1,0 +1,191 @@
+{
+  "format": 1,
+  "model": "qwen",
+  "backend": "torch",
+  "groups": 8,
+  "curve": {
+    "positions": [
+      48,
+      192,
+      448
+    ],
+    "times": [
+      [
+        120.7062,
+        171.8441,
+        164.0737,
+        167.8407,
+        171.8575,
+        179.0478,
+        170.0006,
+        196.1842,
+        200.8759,
+        195.3552,
+        196.79819999999998,
+        216.88809999999998
+      ],
+      [
+        132.4766,
+        179.237,
+        178.9657,
+        152.2826,
+        183.6222,
+        170.25119999999998,
+        184.0656,
+        228.42329999999998,
+        188.9348,
+        199.58759999999998,
+        198.3926,
+        201.91379999999998
+      ],
+      [
+        174.3594,
+        227.3336,
+        228.2925,
+        224.75979999999998,
+        217.69209999999998,
+        216.83159999999998,
+        243.529,
+        254.0536,
+        245.5383,
+        243.5359,
+        252.7618,
+        268.21029999999996
+      ]
+    ]
+  },
+  "options": {
+    "mode": "adaptive",
+    "max_tokens": 64,
+    "width": 12,
+    "lookahead": 14,
+    "temperature": 0.0,
+    "seed": 7,
+    "chunk": 256,
+    "prior_strength": 4.0,
+    "latency_ms": null,
+    "guard": 0.0005
+  },
+  "cases": [
+    [
+      "evidence",
+      "57273dccdd62a815002e99fa",
+      "d65a945fcd73ad080bb7a9e5fa08d051feeef683d4ff8c309cbc742d7aa520e6"
+    ],
+    [
+      "editing",
+      "572a1046af94a219006aa78d",
+      "51298ae09867e14f41c51713ed1eeb6530f639e109b563b11fab05be9a9e1daf"
+    ],
+    [
+      "math",
+      "500",
+      "889fa041f1443f3e055cc9dae439bb8c705654639e1d632038fd112642a9c548"
+    ],
+    [
+      "evidence",
+      "572a096e6aef0514001551e4",
+      "5c7a7018afc32abc78713b4a1077e1944bc8625fb3cc45c2b7d730fb942aa9c2"
+    ],
+    [
+      "editing",
+      "572fc8a904bcaa1900d76d1f",
+      "23874335969be0ae7a2adb6bbd176f2bdcc3c3ce63e87adde8a876da79314c4c"
+    ],
+    [
+      "math",
+      "1014",
+      "a5ad5af57fb3f990a15fd3542d263079669a58ed7d2da8f45beca1b7a462915a"
+    ],
+    [
+      "evidence",
+      "56bec8a13aeaaa14008c9435",
+      "7a9a91223882b08baff2e397d12500d54d597d0c41823dd44b4670be0aa5b71f"
+    ],
+    [
+      "editing",
+      "57113f83b654c5140001fc29",
+      "ac897ef1cfa4cd3af12726d62427b76b81db58c2e1c7cd05e16132a172f88408"
+    ],
+    [
+      "math",
+      "540",
+      "1b140db81efa59a858053e3c90d8283da83de6cb1949dff2886931bdb2496d2d"
+    ],
+    [
+      "evidence",
+      "57373a9fc3c5551400e51e7b",
+      "e9d57b79d9bb89c9f543539b769a7bd27578b661ffb581eb372303c2c5f35ada"
+    ],
+    [
+      "editing",
+      "56f7fde8a6d7ea1400e17367",
+      "d0bb5983d367f981fe466806e13210a43b8bc728cdb9494a6385376b47c7f5a2"
+    ],
+    [
+      "math",
+      "701",
+      "2c92919dd10d8de05365da1b2bff4072ac48fd7b0bee781c4b32830d9ff2dd1e"
+    ],
+    [
+      "evidence",
+      "57297427af94a219006aa453",
+      "95423415f760ea215075b410467dbd0a9d752870a42bc4f29e3a861939c30832"
+    ],
+    [
+      "editing",
+      "5728fea1af94a219006a9ef5",
+      "043ab93912ed344bc380736759ea0437fb50a775da3ab2ca37f0db695d2df3fd"
+    ],
+    [
+      "math",
+      "1185",
+      "fe1aa16462c2ec400b6d43cc6554b2afb28b4c834ca8997ff7825e8798a305ac"
+    ],
+    [
+      "evidence",
+      "5730d523aca1c71400fe5b03",
+      "13cf595b7532a31e113a092be1cc88e80047bc2bfaecfc8333b0da2fa685852d"
+    ],
+    [
+      "editing",
+      "57296d8d1d0469140077941d",
+      "f9b9b61f16f6bb12f00c5b8d25e66ce87da1317987a14e3b918036b63fffdd3f"
+    ],
+    [
+      "math",
+      "1159",
+      "510bea918e3bc515ef3323e0b8accfb59fdd6db5de409c75635f44fe5788474a"
+    ],
+    [
+      "evidence",
+      "5705edcd52bb8914006896ca",
+      "fe6716da804ac20d96666f543f79de8c582d181255d95c1b89dbd957d78b62f9"
+    ],
+    [
+      "editing",
+      "5729a03f1d04691400779593",
+      "ccb2e07ff03b8ce249dd571680efbab55d87107468fb976d6f3d89cbfea34332"
+    ],
+    [
+      "math",
+      "118",
+      "889d790ba03d3fc128c88934e694e57a7b34262f00ca6d6249ef55f2349c2398"
+    ],
+    [
+      "evidence",
+      "57300a9a04bcaa1900d77063",
+      "c6401c1ac7c6bdc2ea236671daf36551fb1ba0fbc20a576b79951f7679db3d7a"
+    ],
+    [
+      "editing",
+      "56f7cb10a6d7ea1400e17284",
+      "e7dce3642c42a87ed553bd6b24da8031ca1797c8acfd6ba38a8462aa1f9b8b4e"
+    ],
+    [
+      "math",
+      "951",
+      "e44076095c5d3e1a3c27814c74f8eedb8e4dc4f09efd2dc67d3512e803da8766"
+    ]
+  ]
+}
