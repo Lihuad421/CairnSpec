@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>CairnSpec · 解码回放</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f5f1;color:#181d27;font:15px/1.65 system-ui,"Microsoft YaHei",sans-serif}
+main{max-width:1250px;margin:auto;padding:28px 4%}header,.row,.legend,nav{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{border-bottom:1px solid #bfc6c9;padding-bottom:17px}header b{font:800 24px/1.15 system-ui;letter-spacing:-.8px}
+code,output,.number,.label{font-family:"Cascadia Mono",Consolas,monospace}
+.label{font-size:12px;letter-spacing:1px;color:#536273}
+h1{font-size:clamp(25px,4vw,43px);letter-spacing:-1px;line-height:1.25;margin:26px 0 10px}
+p{margin:.6em 0}h2{font-size:17px;margin:0 0 8px}small,footer,.muted{color:#586579;font-size:13px}
+button{cursor:pointer;background:white;border:1px solid #a9b4c2;border-radius:6px;color:#18202c;padding:9px 15px;font:inherit}
+button:hover{border-color:#143cb0}button:disabled{opacity:.42;cursor:default}button:focus-visible,input:focus-visible{outline:3px solid #ffad64;outline-offset:2px}
+nav{background:#182331;color:white;border-radius:12px;padding:14px 16px;margin:23px 0 14px}
+input[type=range]{flex:auto;min-width:90px;accent-color:#46d2b4}input[type=checkbox]{accent-color:#2355bd}
+nav button{padding:4px 12px;border-color:#4e6077;color:#fff;background:#304259}
+section{border:1px solid #d4dadb;border-radius:12px;padding:19px;background:white;margin-bottom:14px;min-width:0}
+#graph{overflow:auto;background:#fbfcfc;border:1px solid #e6eaed;border-radius:9px;max-height:570px}
+.legend{justify-content:flex-start;gap:22px;margin:6px 0 12px;font-size:13px}.dot:before{display:inline-block;width:10px;height:10px;content:"";background:var(--c);margin-right:7px;border-radius:50%}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin:20px 0 0}
+.number{display:block;font-size:22px;color:#184582;font-weight:700}
+pre{font:15px/1.65 Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere;min-height:68px;margin-bottom:8px}
+mark{background:#cdf6e3;color:#005a42;border-radius:4px}#warn{color:#9d3b0e}
+#curve{display:flex;align-items:stretch;gap:5px;min-height:130px;overflow-x:auto}
+#curve>div{display:flex;flex-direction:column;justify-content:end;flex:1;min-width:24px;align-items:stretch;text-align:center;font:12px/21px Consolas,monospace}
+#curve i{background:#cbd9f5;border-radius:4px 4px 0 0}#curve .pick{background:#1957ba}
+footer{margin:12px 0 28px}svg{display:block}svg text{font-family:Consolas,monospace}
+@media(max-width:730px){.grid{grid-template-columns:1fr;gap:0}.facts{grid-template-columns:1fr 1fr;gap:10px}
+nav{gap:9px;padding:12px}nav input{order:5;min-width:100%!important}.number{font-size:18px}section{padding:13px}.legend{gap:10px}}
+</style></head>
+<body><main>
+<header><b>CairnSpec</b><code id="model"></code></header>
+<h1>沿着验证过的分支，逐轮看解码</h1>
+<div class="muted" id="intro"></div>
+<nav><button id="prev" aria-label="上一轮">←</button>
+<output id="page" aria-live="polite"></output>
+<input type="range" min="1" value="1" id="scrub" aria-label="选择验证轮次">
+<button id="next" aria-label="下一轮">→</button><button id="fork">下一处分叉</button></nav>
+<section>
+<div class="row"><h2>本轮候选树</h2><label><input type="checkbox" id="prune"> 展开未验证分支</label></div>
+<div class="legend"><span class="dot" style="--c:#078665">写入 KV</span><span class="dot" style="--c:#3268c5">验证后丢弃</span><span class="dot" style="--c:#bfc8cf">预算外</span></div>
+<div id="graph" role="img" aria-label="候选 token 的父子关系与命中路径"></div>
+<div class="facts">
+<div><small>候选 / 验证行</small><b class="number" id="width"></b></div>
+<div><small>期望 / 实际输出</small><b class="number" id="expect"></b></div>
+<div><small>已发布 KV 长度</small><b class="number" id="kv"></b></div>
+<div><small>本轮验证耗时</small><b class="number" id="time"></b></div></div>
+<p id="warn"></p>
+<small>树根是上一轮留下的 token。绿色路径进入缓存，最后一个新输出会留到下一轮处理。节点下方标出 token ID 和估计到达概率。</small>
+</section>
+<div class="grid">
+<section><h2>输出进度</h2><pre id="past"></pre>
+<div class="muted" id="ledger"></div></section>
+<section><div class="row"><h2>每个预算下的预计产出</h2><span class="label" id="unit"></span></div>
+<div id="curve"></div><small id="detail"></small></section>
+</div>
+<footer>本地离线回放 · 使用左右方向键切换。数值来自单次轨迹，含额外诊断开销。独立解码的字节片段可能显示替换字符，完整输出以拼接 ID 解码为准。</footer>
+</main><script>
+"use strict";
+const trace=/*TRACE*/null;
+const $=id=>document.getElementById(id), put=(id,val)=>{$(id).textContent=val};
+const frames=trace.frames, slider=$("scrub"), ns="http://www.w3.org/2000/svg";
+let index=0;
+slider.max=frames.length;
+put("model",trace.model+" / "+trace.backend+" / "+trace.options.mode);
+put("intro",trace.prompt_tokens+" 个输入 token  ·  "+trace.output_tokens+" 个输出 token  ·  "+frames.length+" 轮  ·  预填充 "+trace.prefill_ms.toFixed(1)+" ms  ·  KV 容量 "+(trace.cache_bytes/1048576).toFixed(2)+" MiB");
+function add(parent,type,attrs,text){
+ const node=document.createElementNS(ns,type);
+ for(const [k,v] of Object.entries(attrs)) node.setAttribute(k,String(v));
+ if(text!==undefined)node.textContent=text;
+ parent.appendChild(node);return node;
+}
+function drawTree(frame){
+ const nodes=frame.nodes.filter(n=>n.rank!==null||$("prune").checked).map(n=>({...n,kids:[]}));
+ const map=new Map(nodes.map(n=>[n.id,n]));
+ for(const n of nodes)if(n.parent>=0)map.get(n.parent).kids.push(n);
+ let bottom=0;
+ function walk(n){
+  n.kids.sort((a,b)=>Number(b.accepted)-Number(a.accepted)||(b.reach||0)-(a.reach||0));
+  n.x=16+n.depth*135;
+  if(n.kids.length){
+   n.kids.forEach(walk);n.y=(n.kids[0].y+n.kids[n.kids.length-1].y)/2;
+  }else n.y=14+bottom++*70;
+ }
+ walk(nodes[0]);
+ const host=$("graph");host.replaceChildren();
+ const svg=add(host,"svg",{width:Math.max(...nodes.map(n=>n.x))+126,height:bottom*70+16});
+ for(const n of nodes)if(n.parent>=0){
+  const p=map.get(n.parent),x=p.x+106,y=p.y+25,v=n.y+25;
+  add(svg,"path",{d:"M"+x+","+y+" C"+(x+17)+","+y+" "+(n.x-17)+","+v+" "+n.x+","+v,
+      fill:"none",stroke:n.accepted?"#078665":"#acb8c8","stroke-width":n.accepted?3:1.4});
+ }
+ for(const n of nodes){
+  const g=add(svg,"g",{transform:"translate("+n.x+" "+n.y+")"});
+  const [bg,line,ink]=n.accepted?["#dff8ec","#078665","#065842"]:n.rank!==null?["#e7effe","#3268c5","#134289"]:["#f0f2f3","#b5c0cb","#566476"];
+  add(g,"rect",{width:106,height:50,rx:7,fill:bg,stroke:line});
+  const word=n.label.replace(/\n/g,"↵").replace(/ /g,"·")||"#"+n.token;
+  add(g,"title",{},word+" | "+n.token+" | "+(n.rank===null?"pruned":"row "+n.rank));
+  add(g,"text",{x:53,y:20,"text-anchor":"middle","font-size":13,fill:ink,"font-weight":700},word.length>11?word.slice(0,10)+"…":word);
+  add(g,"text",{x:53,y:38,"text-anchor":"middle","font-size":11,fill:ink},n.token+(n.reach===null?"":"  "+(100*n.reach).toFixed(0)+"%"));
+ }
+ host.scrollLeft=0;host.scrollTop=0;
+}
+function drawCurve(f){
+ const panel=$("curve");panel.replaceChildren();
+ const r=f.record;
+ if(r.expected===null){put("unit","");put("detail","本轮未使用概率预算。");return}
+ let sum=0;
+ const sorted=f.nodes.map(n=>n.reach).sort((a,b)=>b-a),cap=trace.options.latency_ms;
+ const rates=f.costs.map((cost,i)=>(sum+=sorted[i])/cost);
+ const best=Math.max(...rates);
+ rates.forEach((rate,i)=>{
+   const box=document.createElement("div"),bar=document.createElement("i");
+   bar.style.height=90*rate/best+"px";
+   if(cap!==null&&i>0&&f.costs[i]>cap)bar.style.opacity=.25;
+   if(i+1===r.width)bar.className="pick";
+   box.title="width "+(i+1)+"  •  "+f.costs[i].toFixed(3)+"  •  "+rate.toFixed(4);
+   box.append(bar,document.createTextNode(String(i+1)));panel.appendChild(box);
+ });
+ put("unit",trace.measured?"TOKENS / ms":"RELATIVE");
+ put("detail","横轴是验证行数。深蓝表示选中的预算，浅灰表示超过时延约束。"+(trace.measured?"成本按缓存位置对实测曲线插值。":"使用示例代价，不代表硬件速度。"));
+}
+function show(k){
+ index=Math.min(frames.length-1,Math.max(0,k));slider.value=index+1;
+ const f=frames[index],r=f.record;
+ put("page","第 "+(index+1)+" / "+frames.length+" 轮");$("prev").disabled=index===0;$("next").disabled=index===frames.length-1;
+ put("width",r.candidates+" / "+r.width);put("expect",(r.expected===null?"—":r.expected.toFixed(2))+" / "+r.ids.length);
+ put("kv",f.prefix+" → "+f.after);put("time",r.verify_ms.toFixed(2)+" ms");
+ put("warn",r.replayed?"出现近似平局，丢弃整棵树并单独重算根节点。":"");
+ const old=index?frames[index-1].text:"",past=$("past"),mark=document.createElement("mark");
+ if(f.text.startsWith(old)){past.textContent=old;mark.textContent=f.text.slice(old.length);}
+ else{past.textContent="";mark.textContent=f.text}
+ past.appendChild(mark);
+ put("ledger","已结算 "+r.evidence+" 个预测，其中 "+r.carried+" 个跨轮结算。仍有 "+f.pending+" 条等待后续输出。");
+ drawTree(f);drawCurve(f);
+}
+$("prev").onclick=()=>show(index-1);$("next").onclick=()=>show(index+1);
+$("fork").disabled=!frames.some(f=>f.record.branched);
+$("fork").onclick=()=>{for(let j=1;j<=frames.length;j++){const k=(index+j)%frames.length;if(frames[k].record.branched){show(k);break}}};
+slider.oninput=()=>show(+slider.value-1);$("prune").onchange=()=>show(index);
+document.addEventListener("keydown",ev=>{
+ if(ev.target===slider)return;
+ if(ev.key==="ArrowLeft")show(index-1);
+ if(ev.key==="ArrowRight")show(index+1);
+});
+show(0);
+</script></body></html>
