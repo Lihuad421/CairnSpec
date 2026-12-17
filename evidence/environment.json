@@ -1,0 +1,21 @@
+{
+  "system": "Windows",
+  "python": "3.12.3",
+  "processor": "Intel Core i9-13900H",
+  "device": "cpu",
+  "packages": {
+    "fastapi": "0.168.2",
+    "httpx": "0.29.0",
+    "numpy": "2.5.5",
+    "pydantic": "2.14.4",
+    "pytest": "9.2.0",
+    "pytest-cov": "7.1.0",
+    "requests": "2.34.2",
+    "ruff": "0.17.8",
+    "safetensors": "0.8.0",
+    "tokenizers": "0.23.3",
+    "torch": "2.16.0+cpu",
+    "transformers": "5.27.1",
+    "uvicorn": "0.58.0"
+  }
+}
