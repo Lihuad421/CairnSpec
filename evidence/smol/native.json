@@ -1,0 +1,50 @@
+{
+  "model": "smol",
+  "checks": [
+    {
+      "input_tokens": 30,
+      "top1": 4590,
+      "chain": {
+        "max_abs": 2.6702880859375e-05,
+        "mean_abs": 7.229356469906634e-06,
+        "top1": 4590
+      },
+      "fork": {
+        "max_abs": 3.24249267578125e-05,
+        "mean_abs": 5.526364930119598e-06,
+        "top1": 4590
+      }
+    },
+    {
+      "input_tokens": 39,
+      "top1": 504,
+      "chain": {
+        "max_abs": 3.814697265625e-05,
+        "mean_abs": 6.21826620772481e-06,
+        "top1": 504
+      },
+      "fork": {
+        "max_abs": 3.814697265625e-05,
+        "mean_abs": 6.847365057183197e-06,
+        "top1": 504
+      }
+    },
+    {
+      "input_tokens": 35,
+      "top1": 2068,
+      "chain": {
+        "max_abs": 3.528594970703125e-05,
+        "mean_abs": 6.064636636438081e-06,
+        "top1": 2068
+      },
+      "fork": {
+        "max_abs": 4.291534423828125e-05,
+        "mean_abs": 7.253991498146206e-06,
+        "top1": 2068
+      }
+    }
+  ],
+  "attention": "cairn_gqa_v1",
+  "torch": "2.16.0+cpu",
+  "transformers": "5.27.1"
+}
