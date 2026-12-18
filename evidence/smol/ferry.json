@@ -1,0 +1,2875 @@
+{
+  "schema": 1,
+  "model": "smol",
+  "backend": "torch",
+  "measured": true,
+  "options": {
+    "mode": "adaptive",
+    "max_tokens": 100,
+    "width": 12,
+    "lookahead": 14,
+    "temperature": 0.0,
+    "seed": 7,
+    "chunk": 256,
+    "prior_strength": 4.0,
+    "latency_ms": null,
+    "guard": 0.0005
+  },
+  "prefill_ms": 225.7008,
+  "prompt_tokens": 107,
+  "output_tokens": 80,
+  "cache_bytes": 9999360,
+  "frames": [
+    {
+      "record": {
+        "offset": 0,
+        "ids": [
+          504,
+          20933,
+          10166
+        ],
+        "candidates": 75,
+        "width": 3,
+        "expected": 1.2516598348410974,
+        "rows": [
+          0,
+          1,
+          2
+        ],
+        "gap": 0.8578014373779297,
+        "replayed": false,
+        "branched": false,
+        "plan_ms": 0.3208,
+        "verify_ms": 69.0501,
+        "evidence": 3,
+        "carried": 0
+      },
+      "prefix": 106,
+      "after": 109,
+      "pending": 1,
+      "nodes": [
+        {
+          "id": 0,
+          "parent": -1,
+          "depth": 0,
+          "token": 198,
+          "label": "\n",
+          "reach": 1.0,
+          "rank": 0,
+          "accepted": true
+        },
+        {
+          "id": 1,
+          "parent": 0,
+          "depth": 1,
+          "token": 1,
+          "label": "",
+          "reach": 0.04433504831482312,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 2,
+          "parent": 1,
+          "depth": 2,
+          "token": 520,
+          "label": "ass",
+          "reach": 0.029261131887783263,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 3,
+          "parent": 2,
+          "depth": 3,
+          "token": 9531,
+          "label": "istant",
+          "reach": 0.019312347045936953,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 4,
+          "parent": 3,
+          "depth": 4,
+          "token": 198,
+          "label": "\n",
+          "reach": 0.01274614905031839,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 5,
+          "parent": 0,
+          "depth": 1,
+          "token": 504,
+          "label": "The",
+          "reach": 0.15160231014523945,
+          "rank": 1,
+          "accepted": true
+        },
+        {
+          "id": 6,
+          "parent": 5,
+          "depth": 2,
+          "token": 20933,
+          "label": " brass",
+          "reach": 0.10005752469585805,
+          "rank": 2,
+          "accepted": true
+        },
+        {
+          "id": 7,
+          "parent": 6,
+          "depth": 3,
+          "token": 10166,
+          "label": " gate",
+          "reach": 0.06603796629926631,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 8,
+          "parent": 7,
+          "depth": 4,
+          "token": 6370,
+          "label": " closed",
+          "reach": 0.012273267281530028,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 9,
+          "parent": 8,
+          "depth": 5,
+          "token": 418,
+          "label": " at",
+          "reach": 0.00810035640580982,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 10,
+          "parent": 9,
+          "depth": 6,
+          "token": 25232,
+          "label": " midnight",
+          "reach": 0.005346235227834481,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 11,
+          "parent": 10,
+          "depth": 7,
+          "token": 30,
+          "label": ".",
+          "reach": 0.0035285152503707574,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 12,
+          "parent": 11,
+          "depth": 8,
+          "token": 378,
+          "label": " The",
+          "reach": 0.0023288200652447,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 13,
+          "parent": 12,
+          "depth": 9,
+          "token": 4126,
+          "label": " watch",
+          "reach": 0.001537021243061502,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 14,
+          "parent": 13,
+          "depth": 10,
+          "token": 40061,
+          "label": " keeper",
+          "reach": 0.0010144340204205915,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 15,
+          "parent": 14,
+          "depth": 11,
+          "token": 3514,
+          "label": " went",
+          "reach": 0.0006695264534775904,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 16,
+          "parent": 15,
+          "depth": 12,
+          "token": 1478,
+          "label": " home",
+          "reach": 0.0004418874592952097,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 17,
+          "parent": 16,
+          "depth": 13,
+          "token": 30,
+          "label": ".",
+          "reach": 0.0002916457231348384,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 18,
+          "parent": 7,
+          "depth": 4,
+          "token": 6572,
+          "label": " opened",
+          "reach": 0.03263254980197107,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 19,
+          "parent": 18,
+          "depth": 5,
+          "token": 418,
+          "label": " at",
+          "reach": 0.021537482869300906,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 20,
+          "parent": 19,
+          "depth": 6,
+          "token": 33937,
+          "label": " dusk",
+          "reach": 0.005322076270132942,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 21,
+          "parent": 20,
+          "depth": 7,
+          "token": 30,
+          "label": ".",
+          "reach": 0.003512570338287742,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 22,
+          "parent": 21,
+          "depth": 8,
+          "token": 378,
+          "label": " The",
+          "reach": 0.0023182964232699096,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 23,
+          "parent": 22,
+          "depth": 9,
+          "token": 4626,
+          "label": " river",
+          "reach": 0.0015300756393581405,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 24,
+          "parent": 23,
+          "depth": 10,
+          "token": 10657,
+          "label": " pilot",
+          "reach": 0.0010098499219763728,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 25,
+          "parent": 24,
+          "depth": 11,
+          "token": 21051,
+          "label": " lifted",
+          "reach": 0.0006665009485044061,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 26,
+          "parent": 25,
+          "depth": 12,
+          "token": 253,
+          "label": " a",
+          "reach": 0.00043989062601290803,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 27,
+          "parent": 26,
+          "depth": 13,
+          "token": 2382,
+          "label": " red",
+          "reach": 0.00029032781316851934,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 28,
+          "parent": 27,
+          "depth": 14,
+          "token": 7048,
+          "label": " flag",
+          "reach": 0.00019161635669122276,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 29,
+          "parent": 19,
+          "depth": 6,
+          "token": 27616,
+          "label": " noon",
+          "reach": 0.005014187560290541,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 30,
+          "parent": 29,
+          "depth": 7,
+          "token": 30,
+          "label": ".",
+          "reach": 0.0033093637897917572,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 31,
+          "parent": 30,
+          "depth": 8,
+          "token": 378,
+          "label": " The",
+          "reach": 0.00218418010126256,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 32,
+          "parent": 31,
+          "depth": 9,
+          "token": 4626,
+          "label": " river",
+          "reach": 0.0014415588668332897,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 33,
+          "parent": 32,
+          "depth": 10,
+          "token": 10657,
+          "label": " pilot",
+          "reach": 0.0009514288521099713,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 34,
+          "parent": 33,
+          "depth": 11,
+          "token": 21051,
+          "label": " lifted",
+          "reach": 0.000627943042392581,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 35,
+          "parent": 34,
+          "depth": 12,
+          "token": 253,
+          "label": " a",
+          "reach": 0.0004144424079791035,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 36,
+          "parent": 35,
+          "depth": 13,
+          "token": 4461,
+          "label": " blue",
+          "reach": 0.0002735319892662083,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 37,
+          "parent": 36,
+          "depth": 14,
+          "token": 7048,
+          "label": " flag",
+          "reach": 0.0001805311129156975,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 38,
+          "parent": 19,
+          "depth": 6,
+          "token": 16804,
+          "label": " dawn",
+          "reach": 0.004739974178087152,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 39,
+          "parent": 38,
+          "depth": 7,
+          "token": 30,
+          "label": ".",
+          "reach": 0.0031283829575375205,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 40,
+          "parent": 39,
+          "depth": 8,
+          "token": 378,
+          "label": " The",
+          "reach": 0.002064732751974764,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 41,
+          "parent": 40,
+          "depth": 9,
+          "token": 4626,
+          "label": " river",
+          "reach": 0.0013627236163033442,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 42,
+          "parent": 41,
+          "depth": 10,
+          "token": 10657,
+          "label": " pilot",
+          "reach": 0.0008993975867602073,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 43,
+          "parent": 42,
+          "depth": 11,
+          "token": 21051,
+          "label": " lifted",
+          "reach": 0.0005936024072617369,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 44,
+          "parent": 43,
+          "depth": 12,
+          "token": 253,
+          "label": " a",
+          "reach": 0.00039177758879274633,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 45,
+          "parent": 44,
+          "depth": 13,
+          "token": 2537,
+          "label": " white",
+          "reach": 0.00025857320860321256,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 46,
+          "parent": 45,
+          "depth": 14,
+          "token": 7048,
+          "label": " flag",
+          "reach": 0.0001706583176781203,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 47,
+          "parent": 0,
+          "depth": 1,
+          "token": 198,
+          "label": "\n",
+          "reach": 0.03284077652949861,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 48,
+          "parent": 47,
+          "depth": 2,
+          "token": 504,
+          "label": "The",
+          "reach": 0.021674912509469083,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 49,
+          "parent": 48,
+          "depth": 3,
+          "token": 20933,
+          "label": " brass",
+          "reach": 0.014305442256249596,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 50,
+          "parent": 49,
+          "depth": 4,
+          "token": 10166,
+          "label": " gate",
+          "reach": 0.009441591889124733,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 51,
+          "parent": 50,
+          "depth": 5,
+          "token": 6572,
+          "label": " opened",
+          "reach": 0.006231450646822324,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 52,
+          "parent": 51,
+          "depth": 6,
+          "token": 418,
+          "label": " at",
+          "reach": 0.004112757426902734,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 53,
+          "parent": 52,
+          "depth": 7,
+          "token": 16804,
+          "label": " dawn",
+          "reach": 0.0027144199017558046,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 54,
+          "parent": 53,
+          "depth": 8,
+          "token": 30,
+          "label": ".",
+          "reach": 0.001791517135158831,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 55,
+          "parent": 54,
+          "depth": 9,
+          "token": 378,
+          "label": " The",
+          "reach": 0.0011824013092048284,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 56,
+          "parent": 55,
+          "depth": 10,
+          "token": 4626,
+          "label": " river",
+          "reach": 0.0007803848640751868,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 57,
+          "parent": 56,
+          "depth": 11,
+          "token": 10657,
+          "label": " pilot",
+          "reach": 0.0005150540102896234,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 58,
+          "parent": 57,
+          "depth": 12,
+          "token": 21051,
+          "label": " lifted",
+          "reach": 0.00033993564679115143,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 59,
+          "parent": 58,
+          "depth": 13,
+          "token": 253,
+          "label": " a",
+          "reach": 0.00022435752688215995,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 60,
+          "parent": 59,
+          "depth": 14,
+          "token": 2537,
+          "label": " white",
+          "reach": 0.00014807596774222558,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 61,
+          "parent": 0,
+          "depth": 1,
+          "token": 9302,
+          "label": "Rep",
+          "reach": 0.03122186501043882,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 62,
+          "parent": 61,
+          "depth": 2,
+          "token": 1404,
+          "label": "rodu",
+          "reach": 0.020606430906889624,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 63,
+          "parent": 62,
+          "depth": 3,
+          "token": 319,
+          "label": "ce",
+          "reach": 0.013600244398547153,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 64,
+          "parent": 63,
+          "depth": 4,
+          "token": 260,
+          "label": " the",
+          "reach": 0.008976161303041122,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 65,
+          "parent": 64,
+          "depth": 5,
+          "token": 1993,
+          "label": " log",
+          "reach": 0.00592426646000714,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 66,
+          "parent": 65,
+          "depth": 6,
+          "token": 2441,
+          "label": " below",
+          "reach": 0.003910015863604712,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 67,
+          "parent": 66,
+          "depth": 7,
+          "token": 30,
+          "label": ".",
+          "reach": 0.00258061046997911,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 68,
+          "parent": 67,
+          "depth": 8,
+          "token": 5545,
+          "label": " Keep",
+          "reach": 0.0017032029101862127,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 69,
+          "parent": 68,
+          "depth": 9,
+          "token": 260,
+          "label": " the",
+          "reach": 0.0011241139207229004,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 70,
+          "parent": 69,
+          "depth": 10,
+          "token": 1761,
+          "label": " line",
+          "reach": 0.0007419151876771143,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 71,
+          "parent": 70,
+          "depth": 11,
+          "token": 9102,
+          "label": " breaks",
+          "reach": 0.0004896640238668954,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 72,
+          "parent": 71,
+          "depth": 12,
+          "token": 30,
+          "label": ".",
+          "reach": 0.000323178255752151,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 73,
+          "parent": 72,
+          "depth": 13,
+          "token": 13632,
+          "label": " Return",
+          "reach": 0.00021329764879641965,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 74,
+          "parent": 73,
+          "depth": 14,
+          "token": 805,
+          "label": " only",
+          "reach": 0.00014077644820563697,
+          "rank": null,
+          "accepted": false
+        }
+      ],
+      "costs": [
+        42.09084444444444,
+        52.14819305555555,
+        46.74454444444444,
+        49.70415138888889,
+        54.27066249999999,
+        58.35163194444445,
+        58.02707916666667,
+        60.248265277777776,
+        61.07881805555555,
+        57.85861250000001,
+        68.81095972222222,
+        70.10033888888888
+      ],
+      "delta": "The brass gate",
+      "text": "The brass gate"
+    },
+    {
+      "record": {
+        "offset": 3,
+        "ids": [
+          6572,
+          418,
+          16804,
+          30
+        ],
+        "candidates": 49,
+        "width": 10,
+        "expected": 3.2364426612758255,
+        "rows": [
+          0,
+          1,
+          2,
+          9
+        ],
+        "gap": 2.0479564666748047,
+        "replayed": false,
+        "branched": true,
+        "plan_ms": 0.21869999999999998,
+        "verify_ms": 82.9652,
+        "evidence": 11,
+        "carried": 4
+      },
+      "prefix": 109,
+      "after": 113,
+      "pending": 2,
+      "nodes": [
+        {
+          "id": 0,
+          "parent": -1,
+          "depth": 0,
+          "token": 10166,
+          "label": " gate",
+          "reach": 1.0,
+          "rank": 0,
+          "accepted": true
+        },
+        {
+          "id": 1,
+          "parent": 0,
+          "depth": 1,
+          "token": 6370,
+          "label": " closed",
+          "reach": 0.21439063006880257,
+          "rank": 3,
+          "accepted": false
+        },
+        {
+          "id": 2,
+          "parent": 1,
+          "depth": 2,
+          "token": 418,
+          "label": " at",
+          "reach": 0.18866375446054626,
+          "rank": 4,
+          "accepted": false
+        },
+        {
+          "id": 3,
+          "parent": 2,
+          "depth": 3,
+          "token": 25232,
+          "label": " midnight",
+          "reach": 0.16602410392528072,
+          "rank": 5,
+          "accepted": false
+        },
+        {
+          "id": 4,
+          "parent": 3,
+          "depth": 4,
+          "token": 30,
+          "label": ".",
+          "reach": 0.14610121145424704,
+          "rank": 8,
+          "accepted": false
+        },
+        {
+          "id": 5,
+          "parent": 4,
+          "depth": 5,
+          "token": 378,
+          "label": " The",
+          "reach": 0.1285690660797374,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 6,
+          "parent": 5,
+          "depth": 6,
+          "token": 4126,
+          "label": " watch",
+          "reach": 0.1131407781501689,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 7,
+          "parent": 6,
+          "depth": 7,
+          "token": 40061,
+          "label": " keeper",
+          "reach": 0.09956388477214863,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 8,
+          "parent": 7,
+          "depth": 8,
+          "token": 3514,
+          "label": " went",
+          "reach": 0.0876162185994908,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 9,
+          "parent": 8,
+          "depth": 9,
+          "token": 1478,
+          "label": " home",
+          "reach": 0.0771022723675519,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 10,
+          "parent": 9,
+          "depth": 10,
+          "token": 30,
+          "label": ".",
+          "reach": 0.06784999968344568,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 11,
+          "parent": 0,
+          "depth": 1,
+          "token": 6572,
+          "label": " opened",
+          "reach": 0.5656093699311975,
+          "rank": 1,
+          "accepted": true
+        },
+        {
+          "id": 12,
+          "parent": 11,
+          "depth": 2,
+          "token": 418,
+          "label": " at",
+          "reach": 0.4977362455394538,
+          "rank": 2,
+          "accepted": true
+        },
+        {
+          "id": 13,
+          "parent": 12,
+          "depth": 3,
+          "token": 33937,
+          "label": " dusk",
+          "reach": 0.16221556458289962,
+          "rank": 6,
+          "accepted": false
+        },
+        {
+          "id": 14,
+          "parent": 13,
+          "depth": 4,
+          "token": 30,
+          "label": ".",
+          "reach": 0.14274969683295166,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 15,
+          "parent": 14,
+          "depth": 5,
+          "token": 378,
+          "label": " The",
+          "reach": 0.12561973321299746,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 16,
+          "parent": 15,
+          "depth": 6,
+          "token": 4626,
+          "label": " river",
+          "reach": 0.11054536522743777,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 17,
+          "parent": 16,
+          "depth": 7,
+          "token": 10657,
+          "label": " pilot",
+          "reach": 0.09727992140014524,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 18,
+          "parent": 17,
+          "depth": 8,
+          "token": 21051,
+          "label": " lifted",
+          "reach": 0.08560633083212782,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 19,
+          "parent": 18,
+          "depth": 9,
+          "token": 253,
+          "label": " a",
+          "reach": 0.07533357113227249,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 20,
+          "parent": 19,
+          "depth": 10,
+          "token": 2382,
+          "label": " red",
+          "reach": 0.06629354259639979,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 21,
+          "parent": 20,
+          "depth": 11,
+          "token": 7048,
+          "label": " flag",
+          "reach": 0.058338317484831814,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 22,
+          "parent": 21,
+          "depth": 12,
+          "token": 284,
+          "label": " and",
+          "reach": 0.051337719386652,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 23,
+          "parent": 22,
+          "depth": 13,
+          "token": 25693,
+          "label": " waited",
+          "reach": 0.04517719306025376,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 24,
+          "parent": 23,
+          "depth": 14,
+          "token": 327,
+          "label": " for",
+          "reach": 0.03975592989302331,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 25,
+          "parent": 12,
+          "depth": 3,
+          "token": 27616,
+          "label": " noon",
+          "reach": 0.15225495974008998,
+          "rank": 7,
+          "accepted": false
+        },
+        {
+          "id": 26,
+          "parent": 25,
+          "depth": 4,
+          "token": 30,
+          "label": ".",
+          "reach": 0.13398436457127919,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 27,
+          "parent": 26,
+          "depth": 5,
+          "token": 378,
+          "label": " The",
+          "reach": 0.11790624082272569,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 28,
+          "parent": 27,
+          "depth": 6,
+          "token": 4626,
+          "label": " river",
+          "reach": 0.10375749192399861,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 29,
+          "parent": 28,
+          "depth": 7,
+          "token": 10657,
+          "label": " pilot",
+          "reach": 0.09130659289311878,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 30,
+          "parent": 29,
+          "depth": 8,
+          "token": 21051,
+          "label": " lifted",
+          "reach": 0.08034980174594453,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 31,
+          "parent": 30,
+          "depth": 9,
+          "token": 253,
+          "label": " a",
+          "reach": 0.07070782553643118,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 32,
+          "parent": 31,
+          "depth": 10,
+          "token": 4461,
+          "label": " blue",
+          "reach": 0.06222288647205944,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 33,
+          "parent": 32,
+          "depth": 11,
+          "token": 7048,
+          "label": " flag",
+          "reach": 0.054756140095412305,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 34,
+          "parent": 33,
+          "depth": 12,
+          "token": 284,
+          "label": " and",
+          "reach": 0.04818540328396283,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 35,
+          "parent": 34,
+          "depth": 13,
+          "token": 25693,
+          "label": " waited",
+          "reach": 0.04240315488988729,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 36,
+          "parent": 35,
+          "depth": 14,
+          "token": 327,
+          "label": " for",
+          "reach": 0.037314776303100816,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 37,
+          "parent": 12,
+          "depth": 3,
+          "token": 16804,
+          "label": " dawn",
+          "reach": 0.14344682157330793,
+          "rank": 9,
+          "accepted": true
+        },
+        {
+          "id": 38,
+          "parent": 37,
+          "depth": 4,
+          "token": 30,
+          "label": ".",
+          "reach": 0.126233202984511,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 39,
+          "parent": 38,
+          "depth": 5,
+          "token": 378,
+          "label": " The",
+          "reach": 0.11108521862636968,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 40,
+          "parent": 39,
+          "depth": 6,
+          "token": 4626,
+          "label": " river",
+          "reach": 0.09775499239120532,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 41,
+          "parent": 40,
+          "depth": 7,
+          "token": 10657,
+          "label": " pilot",
+          "reach": 0.08602439330426068,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 42,
+          "parent": 41,
+          "depth": 8,
+          "token": 21051,
+          "label": " lifted",
+          "reach": 0.0757014661077494,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 43,
+          "parent": 42,
+          "depth": 9,
+          "token": 253,
+          "label": " a",
+          "reach": 0.06661729017481947,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 44,
+          "parent": 43,
+          "depth": 10,
+          "token": 2537,
+          "label": " white",
+          "reach": 0.058623215353841136,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 45,
+          "parent": 44,
+          "depth": 11,
+          "token": 7048,
+          "label": " flag",
+          "reach": 0.0515884295113802,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 46,
+          "parent": 45,
+          "depth": 12,
+          "token": 284,
+          "label": " and",
+          "reach": 0.045397817970014576,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 47,
+          "parent": 46,
+          "depth": 13,
+          "token": 25693,
+          "label": " waited",
+          "reach": 0.03995007981361283,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 48,
+          "parent": 47,
+          "depth": 14,
+          "token": 327,
+          "label": " for",
+          "reach": 0.03515607023597929,
+          "rank": null,
+          "accepted": false
+        }
+      ],
+      "costs": [
+        41.89122777777777,
+        51.94054097222222,
+        46.501727777777774,
+        49.54013680555555,
+        53.91008124999999,
+        58.09747152777777,
+        57.67232291666666,
+        60.0092048611111,
+        60.79845347222222,
+        57.59440625,
+        68.56840763888889,
+        69.89348055555556
+      ],
+      "delta": " opened at dawn.",
+      "text": "The brass gate opened at dawn."
+    },
+    {
+      "record": {
+        "offset": 7,
+        "ids": [
+          378,
+          4626,
+          10657,
+          21051,
+          253,
+          2537,
+          7048,
+          284,
+          25693,
+          327
+        ],
+        "candidates": 15,
+        "width": 10,
+        "expected": 7.476245499532646,
+        "rows": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "gap": 1.4927921295166016,
+        "replayed": false,
+        "branched": false,
+        "plan_ms": 0.092,
+        "verify_ms": 77.3407,
+        "evidence": 38,
+        "carried": 21
+      },
+      "prefix": 113,
+      "after": 123,
+      "pending": 1,
+      "nodes": [
+        {
+          "id": 0,
+          "parent": -1,
+          "depth": 0,
+          "token": 30,
+          "label": ".",
+          "reach": 1.0,
+          "rank": 0,
+          "accepted": true
+        },
+        {
+          "id": 1,
+          "parent": 0,
+          "depth": 1,
+          "token": 378,
+          "label": " The",
+          "reach": 0.91,
+          "rank": 1,
+          "accepted": true
+        },
+        {
+          "id": 2,
+          "parent": 1,
+          "depth": 2,
+          "token": 4626,
+          "label": " river",
+          "reach": 0.8553999999999999,
+          "rank": 2,
+          "accepted": true
+        },
+        {
+          "id": 3,
+          "parent": 2,
+          "depth": 3,
+          "token": 10657,
+          "label": " pilot",
+          "reach": 0.8040759999999999,
+          "rank": 3,
+          "accepted": true
+        },
+        {
+          "id": 4,
+          "parent": 3,
+          "depth": 4,
+          "token": 21051,
+          "label": " lifted",
+          "reach": 0.7558314399999999,
+          "rank": 4,
+          "accepted": true
+        },
+        {
+          "id": 5,
+          "parent": 4,
+          "depth": 5,
+          "token": 253,
+          "label": " a",
+          "reach": 0.7104815535999999,
+          "rank": 5,
+          "accepted": true
+        },
+        {
+          "id": 6,
+          "parent": 5,
+          "depth": 6,
+          "token": 2537,
+          "label": " white",
+          "reach": 0.6678526603839998,
+          "rank": 6,
+          "accepted": true
+        },
+        {
+          "id": 7,
+          "parent": 6,
+          "depth": 7,
+          "token": 7048,
+          "label": " flag",
+          "reach": 0.6277815007609598,
+          "rank": 7,
+          "accepted": true
+        },
+        {
+          "id": 8,
+          "parent": 7,
+          "depth": 8,
+          "token": 284,
+          "label": " and",
+          "reach": 0.5901146107153022,
+          "rank": 8,
+          "accepted": true
+        },
+        {
+          "id": 9,
+          "parent": 8,
+          "depth": 9,
+          "token": 25693,
+          "label": " waited",
+          "reach": 0.554707734072384,
+          "rank": 9,
+          "accepted": true
+        },
+        {
+          "id": 10,
+          "parent": 9,
+          "depth": 10,
+          "token": 327,
+          "label": " for",
+          "reach": 0.521425270028041,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 11,
+          "parent": 10,
+          "depth": 11,
+          "token": 260,
+          "label": " the",
+          "reach": 0.4901397538263585,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 12,
+          "parent": 11,
+          "depth": 12,
+          "token": 5738,
+          "label": " morning",
+          "reach": 0.46073136859677694,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 13,
+          "parent": 12,
+          "depth": 13,
+          "token": 31936,
+          "label": " ferry",
+          "reach": 0.4330874864809703,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 14,
+          "parent": 13,
+          "depth": 14,
+          "token": 30,
+          "label": ".",
+          "reach": 0.40710223729211203,
+          "rank": null,
+          "accepted": false
+        }
+      ],
+      "costs": [
+        41.62507222222223,
+        51.66367152777778,
+        46.17797222222222,
+        49.321450694444444,
+        53.429306249999996,
+        57.75859097222222,
+        57.19931458333333,
+        59.69045763888889,
+        60.424634027777785,
+        57.24213125,
+        68.24500486111111,
+        69.61766944444445
+      ],
+      "delta": " The river pilot lifted a white flag and waited for",
+      "text": "The brass gate opened at dawn. The river pilot lifted a white flag and waited for"
+    },
+    {
+      "record": {
+        "offset": 17,
+        "ids": [
+          260,
+          5738,
+          31936,
+          30,
+          198,
+          504,
+          20933,
+          10166,
+          6572,
+          418
+        ],
+        "candidates": 15,
+        "width": 10,
+        "expected": 8.412916601338278,
+        "rows": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "gap": 2.8123302459716797,
+        "replayed": false,
+        "branched": false,
+        "plan_ms": 0.1095,
+        "verify_ms": 88.81139999999999,
+        "evidence": 52,
+        "carried": 25
+      },
+      "prefix": 123,
+      "after": 133,
+      "pending": 1,
+      "nodes": [
+        {
+          "id": 0,
+          "parent": -1,
+          "depth": 0,
+          "token": 327,
+          "label": " for",
+          "reach": 1.0,
+          "rank": 0,
+          "accepted": true
+        },
+        {
+          "id": 1,
+          "parent": 0,
+          "depth": 1,
+          "token": 260,
+          "label": " the",
+          "reach": 0.9280000000000002,
+          "rank": 1,
+          "accepted": true
+        },
+        {
+          "id": 2,
+          "parent": 1,
+          "depth": 2,
+          "token": 5738,
+          "label": " morning",
+          "reach": 0.8961828571428572,
+          "rank": 2,
+          "accepted": true
+        },
+        {
+          "id": 3,
+          "parent": 2,
+          "depth": 3,
+          "token": 31936,
+          "label": " ferry",
+          "reach": 0.865456587755102,
+          "rank": 3,
+          "accepted": true
+        },
+        {
+          "id": 4,
+          "parent": 3,
+          "depth": 4,
+          "token": 30,
+          "label": ".",
+          "reach": 0.8357837904606413,
+          "rank": 4,
+          "accepted": true
+        },
+        {
+          "id": 5,
+          "parent": 4,
+          "depth": 5,
+          "token": 198,
+          "label": "\n",
+          "reach": 0.8157249794895859,
+          "rank": 5,
+          "accepted": true
+        },
+        {
+          "id": 6,
+          "parent": 5,
+          "depth": 6,
+          "token": 504,
+          "label": "The",
+          "reach": 0.7961475799818358,
+          "rank": 6,
+          "accepted": true
+        },
+        {
+          "id": 7,
+          "parent": 6,
+          "depth": 7,
+          "token": 20933,
+          "label": " brass",
+          "reach": 0.7770400380622717,
+          "rank": 7,
+          "accepted": true
+        },
+        {
+          "id": 8,
+          "parent": 7,
+          "depth": 8,
+          "token": 10166,
+          "label": " gate",
+          "reach": 0.7583910771487772,
+          "rank": 8,
+          "accepted": true
+        },
+        {
+          "id": 9,
+          "parent": 8,
+          "depth": 9,
+          "token": 6572,
+          "label": " opened",
+          "reach": 0.7401896912972065,
+          "rank": 9,
+          "accepted": true
+        },
+        {
+          "id": 10,
+          "parent": 9,
+          "depth": 10,
+          "token": 418,
+          "label": " at",
+          "reach": 0.7224251387060735,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 11,
+          "parent": 10,
+          "depth": 11,
+          "token": 27616,
+          "label": " noon",
+          "reach": 0.7050869353771277,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 12,
+          "parent": 11,
+          "depth": 12,
+          "token": 30,
+          "label": ".",
+          "reach": 0.6881648489280766,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 13,
+          "parent": 12,
+          "depth": 13,
+          "token": 378,
+          "label": " The",
+          "reach": 0.6716488925538028,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 14,
+          "parent": 13,
+          "depth": 14,
+          "token": 4626,
+          "label": " river",
+          "reach": 0.6555293191325114,
+          "rank": null,
+          "accepted": false
+        }
+      ],
+      "costs": [
+        40.95968333333333,
+        50.971497916666664,
+        45.36858333333333,
+        48.774735416666665,
+        52.22736875,
+        56.91138958333333,
+        56.01679375,
+        58.89358958333332,
+        59.490085416666666,
+        56.36144375,
+        67.43649791666667,
+        68.92814166666666
+      ],
+      "delta": " the morning ferry.\nThe brass gate opened at",
+      "text": "The brass gate opened at dawn. The river pilot lifted a white flag and waited for the morning ferry.\nThe brass gate opened at"
+    },
+    {
+      "record": {
+        "offset": 27,
+        "ids": [
+          27616,
+          30,
+          378,
+          4626,
+          10657,
+          21051,
+          253,
+          4461,
+          7048,
+          284
+        ],
+        "candidates": 15,
+        "width": 10,
+        "expected": 8.841636132491688,
+        "rows": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "gap": 5.727352142333984,
+        "replayed": false,
+        "branched": false,
+        "plan_ms": 0.07869999999999999,
+        "verify_ms": 81.2791,
+        "evidence": 66,
+        "carried": 29
+      },
+      "prefix": 133,
+      "after": 143,
+      "pending": 1,
+      "nodes": [
+        {
+          "id": 0,
+          "parent": -1,
+          "depth": 0,
+          "token": 418,
+          "label": " at",
+          "reach": 1.0,
+          "rank": 0,
+          "accepted": true
+        },
+        {
+          "id": 1,
+          "parent": 0,
+          "depth": 1,
+          "token": 27616,
+          "label": " noon",
+          "reach": 0.9400000000000001,
+          "rank": 1,
+          "accepted": true
+        },
+        {
+          "id": 2,
+          "parent": 1,
+          "depth": 2,
+          "token": 30,
+          "label": ".",
+          "reach": 0.91744,
+          "rank": 2,
+          "accepted": true
+        },
+        {
+          "id": 3,
+          "parent": 2,
+          "depth": 3,
+          "token": 378,
+          "label": " The",
+          "reach": 0.89542144,
+          "rank": 3,
+          "accepted": true
+        },
+        {
+          "id": 4,
+          "parent": 3,
+          "depth": 4,
+          "token": 4626,
+          "label": " river",
+          "reach": 0.87393132544,
+          "rank": 4,
+          "accepted": true
+        },
+        {
+          "id": 5,
+          "parent": 4,
+          "depth": 5,
+          "token": 10657,
+          "label": " pilot",
+          "reach": 0.8634441495347198,
+          "rank": 5,
+          "accepted": true
+        },
+        {
+          "id": 6,
+          "parent": 5,
+          "depth": 6,
+          "token": 21051,
+          "label": " lifted",
+          "reach": 0.8530828197403031,
+          "rank": 6,
+          "accepted": true
+        },
+        {
+          "id": 7,
+          "parent": 6,
+          "depth": 7,
+          "token": 253,
+          "label": " a",
+          "reach": 0.8428458259034194,
+          "rank": 7,
+          "accepted": true
+        },
+        {
+          "id": 8,
+          "parent": 7,
+          "depth": 8,
+          "token": 4461,
+          "label": " blue",
+          "reach": 0.8327316759925782,
+          "rank": 8,
+          "accepted": true
+        },
+        {
+          "id": 9,
+          "parent": 8,
+          "depth": 9,
+          "token": 7048,
+          "label": " flag",
+          "reach": 0.8227388958806672,
+          "rank": 9,
+          "accepted": true
+        },
+        {
+          "id": 10,
+          "parent": 9,
+          "depth": 10,
+          "token": 284,
+          "label": " and",
+          "reach": 0.8128660291300991,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 11,
+          "parent": 10,
+          "depth": 11,
+          "token": 25693,
+          "label": " waited",
+          "reach": 0.8031116367805378,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 12,
+          "parent": 11,
+          "depth": 12,
+          "token": 327,
+          "label": " for",
+          "reach": 0.7934742971391712,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 13,
+          "parent": 12,
+          "depth": 13,
+          "token": 260,
+          "label": " the",
+          "reach": 0.783952605573501,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 14,
+          "parent": 13,
+          "depth": 14,
+          "token": 5432,
+          "label": " island",
+          "reach": 0.7745451743066188,
+          "rank": null,
+          "accepted": false
+        }
+      ],
+      "costs": [
+        40.294294444444446,
+        50.27932430555555,
+        44.559194444444444,
+        48.22802013888889,
+        51.02543125,
+        56.06418819444444,
+        54.83427291666666,
+        58.096721527777774,
+        58.555536805555555,
+        55.48075625,
+        66.62799097222222,
+        68.23861388888889
+      ],
+      "delta": " noon. The river pilot lifted a blue flag and",
+      "text": "The brass gate opened at dawn. The river pilot lifted a white flag and waited for the morning ferry.\nThe brass gate opened at noon. The river pilot lifted a blue flag and"
+    },
+    {
+      "record": {
+        "offset": 37,
+        "ids": [
+          25693,
+          327,
+          260,
+          5432,
+          31936,
+          30,
+          198,
+          504,
+          20933,
+          10166
+        ],
+        "candidates": 15,
+        "width": 10,
+        "expected": 9.068997301222485,
+        "rows": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "gap": 4.933307647705078,
+        "replayed": false,
+        "branched": false,
+        "plan_ms": 0.17049999999999998,
+        "verify_ms": 86.6229,
+        "evidence": 80,
+        "carried": 33
+      },
+      "prefix": 143,
+      "after": 153,
+      "pending": 1,
+      "nodes": [
+        {
+          "id": 0,
+          "parent": -1,
+          "depth": 0,
+          "token": 284,
+          "label": " and",
+          "reach": 1.0,
+          "rank": 0,
+          "accepted": true
+        },
+        {
+          "id": 1,
+          "parent": 0,
+          "depth": 1,
+          "token": 25693,
+          "label": " waited",
+          "reach": 0.9485714285714286,
+          "rank": 1,
+          "accepted": true
+        },
+        {
+          "id": 2,
+          "parent": 1,
+          "depth": 2,
+          "token": 327,
+          "label": " for",
+          "reach": 0.9310593406593406,
+          "rank": 2,
+          "accepted": true
+        },
+        {
+          "id": 3,
+          "parent": 2,
+          "depth": 3,
+          "token": 260,
+          "label": " the",
+          "reach": 0.9138705528317834,
+          "rank": 3,
+          "accepted": true
+        },
+        {
+          "id": 4,
+          "parent": 3,
+          "depth": 4,
+          "token": 5432,
+          "label": " island",
+          "reach": 0.896999096471812,
+          "rank": 4,
+          "accepted": true
+        },
+        {
+          "id": 5,
+          "parent": 4,
+          "depth": 5,
+          "token": 31936,
+          "label": " ferry",
+          "reach": 0.8898231037000374,
+          "rank": 5,
+          "accepted": true
+        },
+        {
+          "id": 6,
+          "parent": 5,
+          "depth": 6,
+          "token": 30,
+          "label": ".",
+          "reach": 0.882704518870437,
+          "rank": 6,
+          "accepted": true
+        },
+        {
+          "id": 7,
+          "parent": 6,
+          "depth": 7,
+          "token": 198,
+          "label": "\n",
+          "reach": 0.8756428827194734,
+          "rank": 7,
+          "accepted": true
+        },
+        {
+          "id": 8,
+          "parent": 7,
+          "depth": 8,
+          "token": 504,
+          "label": "The",
+          "reach": 0.8686377396577175,
+          "rank": 8,
+          "accepted": true
+        },
+        {
+          "id": 9,
+          "parent": 8,
+          "depth": 9,
+          "token": 20933,
+          "label": " brass",
+          "reach": 0.8616886377404557,
+          "rank": 9,
+          "accepted": true
+        },
+        {
+          "id": 10,
+          "parent": 9,
+          "depth": 10,
+          "token": 10166,
+          "label": " gate",
+          "reach": 0.8547951286385319,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 11,
+          "parent": 10,
+          "depth": 11,
+          "token": 6572,
+          "label": " opened",
+          "reach": 0.8479567676094235,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 12,
+          "parent": 11,
+          "depth": 12,
+          "token": 418,
+          "label": " at",
+          "reach": 0.8411731134685481,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 13,
+          "parent": 12,
+          "depth": 13,
+          "token": 33937,
+          "label": " dusk",
+          "reach": 0.8344437285607996,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 14,
+          "parent": 13,
+          "depth": 14,
+          "token": 30,
+          "label": ".",
+          "reach": 0.8277681787323131,
+          "rank": null,
+          "accepted": false
+        }
+      ],
+      "costs": [
+        39.628905555555555,
+        49.587150694444446,
+        43.749805555555554,
+        47.68130486111111,
+        49.82349375,
+        55.21698680555556,
+        53.651752083333335,
+        57.299853472222225,
+        57.62098819444445,
+        54.60006875,
+        65.81948402777778,
+        67.54908611111111
+      ],
+      "delta": " waited for the island ferry.\nThe brass gate",
+      "text": "The brass gate opened at dawn. The river pilot lifted a white flag and waited for the morning ferry.\nThe brass gate opened at noon. The river pilot lifted a blue flag and waited for the island ferry.\nThe brass gate"
+    },
+    {
+      "record": {
+        "offset": 47,
+        "ids": [
+          6572,
+          418,
+          33937,
+          30,
+          378,
+          4626,
+          10657,
+          21051,
+          253,
+          2382
+        ],
+        "candidates": 15,
+        "width": 10,
+        "expected": 9.216752479941256,
+        "rows": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "gap": 0.9725570678710938,
+        "replayed": false,
+        "branched": false,
+        "plan_ms": 0.152,
+        "verify_ms": 85.14229999999999,
+        "evidence": 94,
+        "carried": 37
+      },
+      "prefix": 153,
+      "after": 163,
+      "pending": 1,
+      "nodes": [
+        {
+          "id": 0,
+          "parent": -1,
+          "depth": 0,
+          "token": 10166,
+          "label": " gate",
+          "reach": 1.0,
+          "rank": 0,
+          "accepted": true
+        },
+        {
+          "id": 1,
+          "parent": 0,
+          "depth": 1,
+          "token": 6572,
+          "label": " opened",
+          "reach": 0.9550000000000001,
+          "rank": 1,
+          "accepted": true
+        },
+        {
+          "id": 2,
+          "parent": 1,
+          "depth": 2,
+          "token": 418,
+          "label": " at",
+          "reach": 0.940675,
+          "rank": 2,
+          "accepted": true
+        },
+        {
+          "id": 3,
+          "parent": 2,
+          "depth": 3,
+          "token": 33937,
+          "label": " dusk",
+          "reach": 0.9265648750000001,
+          "rank": 3,
+          "accepted": true
+        },
+        {
+          "id": 4,
+          "parent": 3,
+          "depth": 4,
+          "token": 30,
+          "label": ".",
+          "reach": 0.912666401875,
+          "rank": 4,
+          "accepted": true
+        },
+        {
+          "id": 5,
+          "parent": 4,
+          "depth": 5,
+          "token": 378,
+          "label": " The",
+          "reach": 0.90719040346375,
+          "rank": 5,
+          "accepted": true
+        },
+        {
+          "id": 6,
+          "parent": 5,
+          "depth": 6,
+          "token": 4626,
+          "label": " river",
+          "reach": 0.9017472610429675,
+          "rank": 6,
+          "accepted": true
+        },
+        {
+          "id": 7,
+          "parent": 6,
+          "depth": 7,
+          "token": 10657,
+          "label": " pilot",
+          "reach": 0.8963367774767097,
+          "rank": 7,
+          "accepted": true
+        },
+        {
+          "id": 8,
+          "parent": 7,
+          "depth": 8,
+          "token": 21051,
+          "label": " lifted",
+          "reach": 0.8909587568118494,
+          "rank": 8,
+          "accepted": true
+        },
+        {
+          "id": 9,
+          "parent": 8,
+          "depth": 9,
+          "token": 253,
+          "label": " a",
+          "reach": 0.8856130042709783,
+          "rank": 9,
+          "accepted": true
+        },
+        {
+          "id": 10,
+          "parent": 9,
+          "depth": 10,
+          "token": 2382,
+          "label": " red",
+          "reach": 0.8802993262453525,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 11,
+          "parent": 10,
+          "depth": 11,
+          "token": 7048,
+          "label": " flag",
+          "reach": 0.8750175302878803,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 12,
+          "parent": 11,
+          "depth": 12,
+          "token": 284,
+          "label": " and",
+          "reach": 0.869767425106153,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 13,
+          "parent": 12,
+          "depth": 13,
+          "token": 25693,
+          "label": " waited",
+          "reach": 0.8645488205555161,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 14,
+          "parent": 13,
+          "depth": 14,
+          "token": 327,
+          "label": " for",
+          "reach": 0.859361527632183,
+          "rank": null,
+          "accepted": false
+        }
+      ],
+      "costs": [
+        38.96351666666666,
+        48.89497708333333,
+        42.940416666666664,
+        47.13458958333334,
+        48.62155625,
+        54.369785416666666,
+        52.46923125,
+        56.50298541666666,
+        56.68643958333333,
+        53.71938125,
+        65.01097708333333,
+        66.85955833333334
+      ],
+      "delta": " opened at dusk. The river pilot lifted a red",
+      "text": "The brass gate opened at dawn. The river pilot lifted a white flag and waited for the morning ferry.\nThe brass gate opened at noon. The river pilot lifted a blue flag and waited for the island ferry.\nThe brass gate opened at dusk. The river pilot lifted a red"
+    },
+    {
+      "record": {
+        "offset": 57,
+        "ids": [
+          7048,
+          284,
+          25693,
+          327,
+          260,
+          9053,
+          31936,
+          30,
+          198,
+          504
+        ],
+        "candidates": 15,
+        "width": 10,
+        "expected": 9.322136698461295,
+        "rows": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "gap": 3.782907485961914,
+        "replayed": false,
+        "branched": false,
+        "plan_ms": 0.2471,
+        "verify_ms": 97.0175,
+        "evidence": 108,
+        "carried": 41
+      },
+      "prefix": 163,
+      "after": 173,
+      "pending": 1,
+      "nodes": [
+        {
+          "id": 0,
+          "parent": -1,
+          "depth": 0,
+          "token": 2382,
+          "label": " red",
+          "reach": 1.0,
+          "rank": 0,
+          "accepted": true
+        },
+        {
+          "id": 1,
+          "parent": 0,
+          "depth": 1,
+          "token": 7048,
+          "label": " flag",
+          "reach": 0.9600000000000001,
+          "rank": 1,
+          "accepted": true
+        },
+        {
+          "id": 2,
+          "parent": 1,
+          "depth": 2,
+          "token": 284,
+          "label": " and",
+          "reach": 0.9478736842105263,
+          "rank": 2,
+          "accepted": true
+        },
+        {
+          "id": 3,
+          "parent": 2,
+          "depth": 3,
+          "token": 25693,
+          "label": " waited",
+          "reach": 0.935900542936288,
+          "rank": 3,
+          "accepted": true
+        },
+        {
+          "id": 4,
+          "parent": 3,
+          "depth": 4,
+          "token": 327,
+          "label": " for",
+          "reach": 0.9240786413413031,
+          "rank": 4,
+          "accepted": true
+        },
+        {
+          "id": 5,
+          "parent": 4,
+          "depth": 5,
+          "token": 260,
+          "label": " the",
+          "reach": 0.9196430638628649,
+          "rank": 5,
+          "accepted": true
+        },
+        {
+          "id": 6,
+          "parent": 5,
+          "depth": 6,
+          "token": 9053,
+          "label": " evening",
+          "reach": 0.9152287771563231,
+          "rank": 6,
+          "accepted": true
+        },
+        {
+          "id": 7,
+          "parent": 6,
+          "depth": 7,
+          "token": 31936,
+          "label": " ferry",
+          "reach": 0.9108356790259727,
+          "rank": 7,
+          "accepted": true
+        },
+        {
+          "id": 8,
+          "parent": 7,
+          "depth": 8,
+          "token": 30,
+          "label": ".",
+          "reach": 0.906463667766648,
+          "rank": 8,
+          "accepted": true
+        },
+        {
+          "id": 9,
+          "parent": 8,
+          "depth": 9,
+          "token": 198,
+          "label": "\n",
+          "reach": 0.9021126421613681,
+          "rank": 9,
+          "accepted": true
+        },
+        {
+          "id": 10,
+          "parent": 9,
+          "depth": 10,
+          "token": 504,
+          "label": "The",
+          "reach": 0.8977825014789935,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 11,
+          "parent": 10,
+          "depth": 11,
+          "token": 20933,
+          "label": " brass",
+          "reach": 0.8934731454718944,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 12,
+          "parent": 11,
+          "depth": 12,
+          "token": 10166,
+          "label": " gate",
+          "reach": 0.8891844743736292,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 13,
+          "parent": 12,
+          "depth": 13,
+          "token": 6370,
+          "label": " closed",
+          "reach": 0.8849163888966358,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 14,
+          "parent": 13,
+          "depth": 14,
+          "token": 418,
+          "label": " at",
+          "reach": 0.8806687902299319,
+          "rank": null,
+          "accepted": false
+        }
+      ],
+      "costs": [
+        38.29812777777778,
+        48.20280347222222,
+        42.131027777777774,
+        46.58787430555556,
+        47.41961875,
+        53.522584027777775,
+        51.286710416666665,
+        55.706117361111104,
+        55.75189097222222,
+        52.83869375,
+        64.20247013888888,
+        66.17003055555556
+      ],
+      "delta": " flag and waited for the evening ferry.\nThe",
+      "text": "The brass gate opened at dawn. The river pilot lifted a white flag and waited for the morning ferry.\nThe brass gate opened at noon. The river pilot lifted a blue flag and waited for the island ferry.\nThe brass gate opened at dusk. The river pilot lifted a red flag and waited for the evening ferry.\nThe"
+    },
+    {
+      "record": {
+        "offset": 67,
+        "ids": [
+          20933,
+          10166,
+          6370,
+          418,
+          25232,
+          30,
+          378,
+          4126,
+          40061,
+          3514
+        ],
+        "candidates": 13,
+        "width": 10,
+        "expected": 9.401658580010869,
+        "rows": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "gap": 3.321422576904297,
+        "replayed": false,
+        "branched": false,
+        "plan_ms": 0.1573,
+        "verify_ms": 78.3775,
+        "evidence": 122,
+        "carried": 45
+      },
+      "prefix": 173,
+      "after": 183,
+      "pending": 1,
+      "nodes": [
+        {
+          "id": 0,
+          "parent": -1,
+          "depth": 0,
+          "token": 504,
+          "label": "The",
+          "reach": 1.0,
+          "rank": 0,
+          "accepted": true
+        },
+        {
+          "id": 1,
+          "parent": 0,
+          "depth": 1,
+          "token": 20933,
+          "label": " brass",
+          "reach": 0.9640000000000001,
+          "rank": 1,
+          "accepted": true
+        },
+        {
+          "id": 2,
+          "parent": 1,
+          "depth": 2,
+          "token": 10166,
+          "label": " gate",
+          "reach": 0.9534836363636364,
+          "rank": 2,
+          "accepted": true
+        },
+        {
+          "id": 3,
+          "parent": 2,
+          "depth": 3,
+          "token": 6370,
+          "label": " closed",
+          "reach": 0.9430819966942149,
+          "rank": 3,
+          "accepted": true
+        },
+        {
+          "id": 4,
+          "parent": 3,
+          "depth": 4,
+          "token": 418,
+          "label": " at",
+          "reach": 0.9327938294575506,
+          "rank": 4,
+          "accepted": true
+        },
+        {
+          "id": 5,
+          "parent": 4,
+          "depth": 5,
+          "token": 25232,
+          "label": " midnight",
+          "reach": 0.9290626541397204,
+          "rank": 5,
+          "accepted": true
+        },
+        {
+          "id": 6,
+          "parent": 5,
+          "depth": 6,
+          "token": 30,
+          "label": ".",
+          "reach": 0.9253464035231616,
+          "rank": 6,
+          "accepted": true
+        },
+        {
+          "id": 7,
+          "parent": 6,
+          "depth": 7,
+          "token": 378,
+          "label": " The",
+          "reach": 0.9216450179090689,
+          "rank": 7,
+          "accepted": true
+        },
+        {
+          "id": 8,
+          "parent": 7,
+          "depth": 8,
+          "token": 4126,
+          "label": " watch",
+          "reach": 0.9179584378374327,
+          "rank": 8,
+          "accepted": true
+        },
+        {
+          "id": 9,
+          "parent": 8,
+          "depth": 9,
+          "token": 40061,
+          "label": " keeper",
+          "reach": 0.914286604086083,
+          "rank": 9,
+          "accepted": true
+        },
+        {
+          "id": 10,
+          "parent": 9,
+          "depth": 10,
+          "token": 3514,
+          "label": " went",
+          "reach": 0.9106294576697387,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 11,
+          "parent": 10,
+          "depth": 11,
+          "token": 1478,
+          "label": " home",
+          "reach": 0.9069869398390598,
+          "rank": null,
+          "accepted": false
+        },
+        {
+          "id": 12,
+          "parent": 11,
+          "depth": 12,
+          "token": 30,
+          "label": ".",
+          "reach": 0.9033589920797035,
+          "rank": null,
+          "accepted": false
+        }
+      ],
+      "costs": [
+        37.63273888888889,
+        47.510629861111106,
+        41.32163888888889,
+        46.04115902777778,
+        46.21768125,
+        52.67538263888889,
+        50.10418958333334,
+        54.90924930555555,
+        54.81734236111111,
+        51.95800625,
+        63.39396319444444,
+        65.48050277777777
+      ],
+      "delta": " brass gate closed at midnight. The watch keeper went",
+      "text": "The brass gate opened at dawn. The river pilot lifted a white flag and waited for the morning ferry.\nThe brass gate opened at noon. The river pilot lifted a blue flag and waited for the island ferry.\nThe brass gate opened at dusk. The river pilot lifted a red flag and waited for the evening ferry.\nThe brass gate closed at midnight. The watch keeper went"
+    },
+    {
+      "record": {
+        "offset": 77,
+        "ids": [
+          1478,
+          30,
+          2
+        ],
+        "candidates": 3,
+        "width": 3,
+        "expected": 2.925259636363636,
+        "rows": [
+          0,
+          1,
+          2
+        ],
+        "gap": 0.9251689910888672,
+        "replayed": false,
+        "branched": false,
+        "plan_ms": 0.0717,
+        "verify_ms": 69.3038,
+        "evidence": 126,
+        "carried": 47
+      },
+      "prefix": 183,
+      "after": 186,
+      "pending": 0,
+      "nodes": [
+        {
+          "id": 0,
+          "parent": -1,
+          "depth": 0,
+          "token": 3514,
+          "label": " went",
+          "reach": 1.0,
+          "rank": 0,
+          "accepted": true
+        },
+        {
+          "id": 1,
+          "parent": 0,
+          "depth": 1,
+          "token": 1478,
+          "label": " home",
+          "reach": 0.9672727272727273,
+          "rank": 1,
+          "accepted": true
+        },
+        {
+          "id": 2,
+          "parent": 1,
+          "depth": 2,
+          "token": 30,
+          "label": ".",
+          "reach": 0.957986909090909,
+          "rank": 2,
+          "accepted": true
+        }
+      ],
+      "costs": [
+        36.967349999999996,
+        46.81845624999999,
+        40.512249999999995
+      ],
+      "delta": " home.",
+      "text": "The brass gate opened at dawn. The river pilot lifted a white flag and waited for the morning ferry.\nThe brass gate opened at noon. The river pilot lifted a blue flag and waited for the island ferry.\nThe brass gate opened at dusk. The river pilot lifted a red flag and waited for the evening ferry.\nThe brass gate closed at midnight. The watch keeper went home."
+    }
+  ]
+}
