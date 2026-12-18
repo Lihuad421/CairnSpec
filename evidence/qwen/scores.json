@@ -1,0 +1,106 @@
+{
+  "combined": {
+    "cases": 24,
+    "decisions": 456,
+    "tokens": 1258,
+    "labels": 1431,
+    "late": 333,
+    "estimates": {
+      "prior": {
+        "brier": 0.1140423480083858,
+        "expected_count_mae": 0.9801433183922917
+      },
+      "immediate": {
+        "brier": 0.11277211908968403,
+        "expected_count_mae": 0.8878823962565194
+      },
+      "carried": {
+        "brier": 0.11312254333578699,
+        "expected_count_mae": 0.892365460951881
+      }
+    },
+    "brier_delta": 0.000350424246102978,
+    "brier_delta_ci95": [
+      -0.0003485444594831415,
+      0.0012280277477634514
+    ]
+  },
+  "editing": {
+    "cases": 8,
+    "decisions": 56,
+    "tokens": 512,
+    "labels": 651,
+    "late": 147,
+    "estimates": {
+      "prior": {
+        "brier": 0.032057142857142895,
+        "expected_count_mae": 3.227791049581885
+      },
+      "immediate": {
+        "brier": 0.0313510326405588,
+        "expected_count_mae": 2.461438075130382
+      },
+      "carried": {
+        "brier": 0.03134661247524618,
+        "expected_count_mae": 2.4546452956352383
+      }
+    },
+    "brier_delta": -4.420165312620935e-06,
+    "brier_delta_ci95": [
+      -4.478877342174186e-06,
+      -4.380722408329383e-06
+    ]
+  },
+  "evidence": {
+    "cases": 8,
+    "decisions": 50,
+    "tokens": 234,
+    "labels": 325,
+    "late": 100,
+    "estimates": {
+      "prior": {
+        "brier": 0.08694523076923075,
+        "expected_count_mae": 2.081753845685966
+      },
+      "immediate": {
+        "brier": 0.08809242002425488,
+        "expected_count_mae": 2.0428375823643403
+      },
+      "carried": {
+        "brier": 0.08916871689462837,
+        "expected_count_mae": 2.0804912617778286
+      }
+    },
+    "brier_delta": 0.0010762968703734845,
+    "brier_delta_ci95": [
+      -2.938300052979031e-06,
+      0.0032130146248101803
+    ]
+  },
+  "math": {
+    "cases": 8,
+    "decisions": 350,
+    "tokens": 512,
+    "labels": 455,
+    "late": 86,
+    "estimates": {
+      "prior": {
+        "brier": 0.25069934065934074,
+        "expected_count_mae": 0.463146748931432
+      },
+      "immediate": {
+        "brier": 0.24689526079220045,
+        "expected_count_mae": 0.4711198896212985
+      },
+      "carried": {
+        "brier": 0.2472349050579598,
+        "expected_count_mae": 0.4726684301416942
+      }
+    },
+    "brier_delta": 0.0003396442657593304,
+    "brier_delta_ci95": [
+      -0.0014192315702136193,
+      0.002593868639997304
+    ]
+  }
+}
